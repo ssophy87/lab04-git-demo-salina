@@ -1,4 +1,4 @@
-﻿namespace переделала_лр_4
+﻿namespace NavigationDemo
 {
     partial class DetailsForm
     {
